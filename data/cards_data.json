@@ -1,0 +1,9 @@
+[
+  { "type": "gain_gold", "amount": 150, "description": "Colheita abundante: ganhe 150 ouro." },
+  { "type": "lose_gold", "amount": 130, "description": "Invasao barbara: perca 130 ouro." },
+  { "type": "gain_gold", "amount": 100, "description": "Tributo de vassalos leais: ganhe 100 ouro." },
+  { "type": "lose_gold", "amount": 90, "description": "Reparo das muralhas: perca 90 ouro." },
+  { "type": "move_to", "tile_index": 3, "description": "Ordem do rei: siga para o Mercado de Eldoria." },
+  { "type": "move_to", "tile_index": 9, "description": "Missao militar: marche para o Castelo de Ferro Negro." },
+  { "type": "go_to_jail", "description": "Acusado de traicao: va para o calabouco." }
+]

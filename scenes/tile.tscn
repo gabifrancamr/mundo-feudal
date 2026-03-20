@@ -1,0 +1,35 @@
+[gd_scene load_steps=5 format=3]
+
+[ext_resource type="Script" path="res://scripts/tile.gd" id="1_tile"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_title"]
+font_size = 14
+outline_size = 1
+
+[node name="Tile" type="ColorRect"]
+custom_minimum_size = Vector2(120, 120)
+offset_right = 120.0
+offset_bottom = 120.0
+script = ExtResource("1_tile")
+
+[node name="VBox" type="VBoxContainer" parent="."]
+offset_left = 6.0
+offset_top = 6.0
+offset_right = 114.0
+offset_bottom = 114.0
+
+[node name="Title" type="Label" parent="VBox"]
+layout_mode = 2
+autowrap_mode = 3
+label_settings = SubResource("LabelSettings_title")
+text = "Territorio"
+
+[node name="SubTitle" type="Label" parent="VBox"]
+layout_mode = 2
+autowrap_mode = 3
+text = ""
+
+[node name="Owner" type="Label" parent="VBox"]
+layout_mode = 2
+autowrap_mode = 3
+text = ""

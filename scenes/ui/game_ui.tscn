@@ -1,0 +1,91 @@
+[gd_scene format=3]
+
+[node name="UI" type="Control"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="Panel" type="Panel" parent="."]
+layout_mode = 1
+offset_left = 640.0
+offset_top = 18.0
+offset_right = 1014.0
+offset_bottom = 640.0
+
+[node name="Margin" type="MarginContainer" parent="Panel"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_left = 10
+theme_override_constants/margin_top = 10
+theme_override_constants/margin_right = 10
+theme_override_constants/margin_bottom = 10
+
+[node name="VBox" type="VBoxContainer" parent="Panel/Margin"]
+layout_mode = 2
+theme_override_constants/separation = 8
+
+[node name="PlayersSelector" type="OptionButton" parent="Panel/Margin/VBox"]
+layout_mode = 2
+item_count = 3
+selected = 0
+popup/item_0/text = "2 nobres"
+popup/item_0/id = 0
+popup/item_1/text = "3 nobres"
+popup/item_1/id = 1
+popup/item_2/text = "4 nobres"
+popup/item_2/id = 2
+
+[node name="StatusLabel" type="Label" parent="Panel/Margin/VBox"]
+layout_mode = 2
+autowrap_mode = 3
+text = ""
+
+[node name="CurrentPlayerLabel" type="Label" parent="Panel/Margin/VBox"]
+layout_mode = 2
+text = "Nobre atual: -"
+
+[node name="GoldLabel" type="Label" parent="Panel/Margin/VBox"]
+layout_mode = 2
+text = "Ouro: -"
+
+[node name="DiceLabel" type="Label" parent="Panel/Margin/VBox"]
+layout_mode = 2
+text = "Dados: -"
+
+[node name="OwnersLabel" type="Label" parent="Panel/Margin/VBox"]
+layout_mode = 2
+size_flags_vertical = 3
+autowrap_mode = 3
+text = "Territorios: nenhum"
+
+[node name="Buttons" type="VBoxContainer" parent="Panel/Margin/VBox"]
+layout_mode = 2
+theme_override_constants/separation = 6
+
+[node name="StartButton" type="Button" parent="Panel/Margin/VBox/Buttons"]
+layout_mode = 2
+text = "Iniciar Partida"
+
+[node name="RollButton" type="Button" parent="Panel/Margin/VBox/Buttons"]
+layout_mode = 2
+text = "Rolar Dados"
+
+[node name="BuyButton" type="Button" parent="Panel/Margin/VBox/Buttons"]
+layout_mode = 2
+text = "Comprar Territorio"
+
+[node name="PayDungeonButton" type="Button" parent="Panel/Margin/VBox/Buttons"]
+layout_mode = 2
+text = "Pagar 100 Ouro (Calabouco)"
+
+[node name="EndTurnButton" type="Button" parent="Panel/Margin/VBox/Buttons"]
+layout_mode = 2
+text = "Encerrar Turno"

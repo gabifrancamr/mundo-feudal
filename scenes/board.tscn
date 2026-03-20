@@ -1,0 +1,23 @@
+[gd_scene load_steps=4 format=3]
+
+[ext_resource type="PackedScene" path="res://scenes/tile.tscn" id="1_tile_scene"]
+[ext_resource type="PackedScene" path="res://scenes/player.tscn" id="2_player_scene"]
+[ext_resource type="Script" path="res://scripts/board.gd" id="3_board"]
+
+[node name="Board" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("3_board")
+tile_scene = ExtResource("1_tile_scene")
+player_scene = ExtResource("2_player_scene")
+
+[node name="TilesContainer" type="Control" parent="."]
+layout_mode = 1
+offset_right = 800.0
+offset_bottom = 640.0
+
+[node name="PlayersContainer" type="Node2D" parent="."]

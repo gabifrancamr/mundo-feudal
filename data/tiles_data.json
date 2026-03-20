@@ -1,0 +1,18 @@
+[
+  { "type": "start", "name": "Portao do Reino" },
+  { "type": "territory", "name": "Vila de Pedra Alta", "cost": 100, "tribute": 20, "owner": -1 },
+  { "type": "gain_gold", "name": "Arauto da Prosperidade", "effect_values": [150, 100] },
+  { "type": "territory", "name": "Mercado de Eldoria", "cost": 120, "tribute": 25, "owner": -1 },
+  { "type": "tax", "name": "Dizimo da Coroa", "tax": 90 },
+  { "type": "territory", "name": "Fortaleza da Neblina", "cost": 160, "tribute": 35, "owner": -1 },
+  { "type": "lose_gold", "name": "Pergaminho Arcano", "effect_values": [130, 90] },
+  { "type": "territory", "name": "Vila de Carvalho", "cost": 180, "tribute": 40, "owner": -1 },
+  { "type": "jail", "name": "Calabouco Real" },
+  { "type": "territory", "name": "Castelo de Ferro Negro", "cost": 220, "tribute": 50, "owner": -1 },
+  { "type": "tax", "name": "Tributo de Guerra", "tax": 120 },
+  { "type": "territory", "name": "Mercado de Sol Dourado", "cost": 240, "tribute": 55, "owner": -1 },
+  { "type": "move_to", "name": "Chamado do Conselho", "move_targets": [0] },
+  { "type": "territory", "name": "Fortaleza do Corvo", "cost": 260, "tribute": 60, "owner": -1 },
+  { "type": "go_to_jail", "name": "Mensagem do Trono" },
+  { "type": "territory", "name": "Castelo de Vale Prateado", "cost": 300, "tribute": 70, "owner": -1 }
+]
